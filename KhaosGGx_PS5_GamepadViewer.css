@@ -1,0 +1,19 @@
+/* KhaosGGx PS5 DualSense Gamepad Viewer skin */
+html,body{margin:0!important;padding:0!important;background:transparent!important;overflow:hidden!important}
+.controller.xbox{position:relative!important;width:1536px!important;height:1024px!important;margin:0!important;background:url('https://raw.githubusercontent.com/khaosggx/PS5KhaosGGxController/main/controller.png') 0 0/1536px 1024px no-repeat!important;box-shadow:none!important}
+.xbox .sticks,.xbox .abxy,.xbox .dpad,.xbox .arrows,.xbox .bumpers,.xbox .triggers,.xbox .touchpad,.xbox .meta,.xbox .back,.xbox .start,.xbox .quadrant{background-image:none!important}
+.xbox .stick,.xbox .button,.xbox .face,.xbox .bumper,.xbox .trigger{background-image:none!important;opacity:0!important;box-shadow:none!important}
+.xbox .sticks{position:absolute!important;left:385px!important;top:405px!important;width:770px!important;height:220px!important}
+.xbox .stick{position:absolute!important;width:210px!important;height:210px!important;border-radius:50%!important}
+.xbox .stick.left{left:20px!important;top:0!important}.xbox .stick.right{left:535px!important;top:0!important}
+.xbox .dpad{position:absolute!important;left:145px!important;top:245px!important;width:270px!important;height:270px!important}
+.xbox .abxy{position:absolute!important;left:1115px!important;top:205px!important;width:300px!important;height:300px!important}
+.xbox .button{position:absolute!important;width:88px!important;height:88px!important;border-radius:50%!important}
+.xbox .a{left:106px!important;top:188px!important}.xbox .b{left:194px!important;top:100px!important}.xbox .x{left:18px!important;top:100px!important}.xbox .y{left:106px!important;top:12px!important}
+.xbox .bumpers{position:absolute!important;left:220px!important;top:35px!important;width:1090px!important;height:90px!important}.xbox .bumper{width:500px!important;height:90px!important}.xbox .bumper.left{float:left!important}.xbox .bumper.right{float:right!important}
+.xbox .triggers{position:absolute!important;left:220px!important;top:35px!important;width:1090px!important;height:170px!important}.xbox .trigger{width:500px!important;height:170px!important}.xbox .trigger.left{float:left!important}.xbox .trigger.right{float:right!important;transform:none!important}
+.xbox .touchpad{position:absolute!important;left:470px!important;top:45px!important;width:600px!important;height:330px!important;background:transparent!important}
+.xbox .meta{position:absolute!important;left:730px!important;top:445px!important;width:80px!important;height:80px!important;background:transparent!important}
+.xbox .back,.xbox .start{position:absolute!important;opacity:0!important;background:transparent!important}
+.xbox .button.pressed,.xbox .stick.pressed,.xbox .bumper.pressed,.xbox .trigger.pressed,.xbox .touchpad.pressed,.xbox .meta.pressed{opacity:1!important;background:rgba(255,255,255,.22)!important;border:3px solid rgba(255,255,255,.85)!important;box-shadow:0 0 22px rgba(255,255,255,.85)!important;box-sizing:border-box!important}
+.controller.xbox,.controller.xbox *{border-radius:0}
